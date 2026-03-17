@@ -1,0 +1,382 @@
+{
+   "type": "FeatureCollection",
+   "features": [
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34244372,29.64727698 ]
+    },
+    "properties": {
+    "id":1,
+    "name":"Broward Hall",
+    "type":"missingModular",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34919959,29.64850651 ]
+    },
+    "properties": {
+    "id":2,
+    "name":"Weil Hall West End",
+    "type":"missingModular",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35023299,29.64843926 ]
+    },
+    "properties": {
+    "id":3,
+    "name":"Gator Dining",
+    "type":"missingModular",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3457318,29.64872825 ]
+    },
+    "properties": {
+    "id":4,
+    "name":"Bryant Space",
+    "type":"missingModular",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34044801,29.65070023 ]
+    },
+    "properties": {
+    "id":5,
+    "name":"Gerson Hall",
+    "type":"missingModular",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34394587,29.64901536 ]
+    },
+    "properties": {
+    "id":6,
+    "name":"Turlington",
+    "type":"missingModular",
+    "note":"Suggested to replace with rack by Century Tower"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34062082,29.64882619 ]
+    },
+    "properties": {
+    "id":7,
+    "name":"Little Hall",
+    "type":"missingModular",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34698595,29.64515502 ]
+    },
+    "properties": {
+    "id":8,
+    "name":"McCarty Bus Stop",
+    "type":"missingModular",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35081207,29.65008877 ]
+    },
+    "properties": {
+    "id":9,
+    "name":"O Dome",
+    "type":"missingModular",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.33918669,29.6472415 ]
+    },
+    "properties": {
+    "id":10,
+    "name":"Normal Hall",
+    "type":"missingModular",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35025736,29.6500605 ]
+    },
+    "properties": {
+    "id":11,
+    "name":"Between O Dome and Stadium 1",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35001707,29.64914616 ]
+    },
+    "properties": {
+    "id":12,
+    "name":"Between O Dome and Stadium 2",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35026157,29.64581593 ]
+    },
+    "properties": {
+    "id":13,
+    "name":"Graham Hall Bus Stop",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.33980433,29.65123 ]
+    },
+    "properties": {
+    "id":14,
+    "name":"Heavener Path",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.33953795,29.65187676 ]
+    },
+    "properties": {
+    "id":15,
+    "name":"SW Corner of University & SW 13th St",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34110466,29.64743508 ]
+    },
+    "properties": {
+    "id":16,
+    "name":"Between Fine Arts & Architecture",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34017359,29.64493245 ]
+    },
+    "properties": {
+    "id":17,
+    "name":"Beaty Towers Bus Stop",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.340545,29.64468227 ]
+    },
+    "properties": {
+    "id":18,
+    "name":"Beaty Towers Crosswalk",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34501458,29.64493549 ]
+    },
+    "properties": {
+    "id":19,
+    "name":"Dickinson Bus Stop",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34682845,29.64473974 ]
+    },
+    "properties": {
+    "id":20,
+    "name":"Museum Rd & McCarty Dr",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34856682,29.64478317 ]
+    },
+    "properties": {
+    "id":21,
+    "name":"Museum Rd & Sweetwater Dr",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35057098,29.64109653 ]
+    },
+    "properties": {
+    "id":22,
+    "name":"Commuter Lot Crosswalk",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35061429,29.64224469 ]
+    },
+    "properties": {
+    "id":23,
+    "name":"Parking Garage 14 Bus Stop",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35146461,29.6389196 ]
+    },
+    "properties": {
+    "id":24,
+    "name":"Band Field Crosswalk",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35051035,29.63782354 ]
+    },
+    "properties": {
+    "id":25,
+    "name":"Davis Pavillion Crosswalk",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34863787,29.63746337 ]
+    },
+    "properties": {
+    "id":26,
+    "name":"UF Medical Plaza Crosswalk",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.36853987,29.63751149 ]
+    },
+    "properties": {
+    "id":27,
+    "name":"SW Recreation Center Crosswalk/Bus Stop",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35796533,29.64643861 ]
+    },
+    "properties": {
+    "id":28,
+    "name":"Fraternity Row South Bus Stop",
+    "type":"proposedRack",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3460563,29.64083685 ]
+    },
+    "properties": {
+    "id":29,
+    "name":"Biomedical Sciences Bus Stop",
+    "type":"proposedRack",
+    "note":"Previous rack location"
+    }
+  }
+]
+}
