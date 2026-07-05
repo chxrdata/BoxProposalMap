@@ -169,7 +169,7 @@ map.on('load', async () => {
         let typeTag = '';
         switch (type) {
             case 'missingModular':
-                typeTag = '<div class="modular-tag"><span class="modular-icon"></span>Missing Modular</div>';
+                typeTag = '<div class="modular-tag"><span class="modular-icon"></span>Modular Removed</div>';
                 break;
             case 'proposedRack':
                 typeTag = '<div class="box-tag"><span class="box-icon"></span>Proposed Rack</div>';
