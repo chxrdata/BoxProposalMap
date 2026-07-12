@@ -96,6 +96,7 @@ map.on('load', async () => {
         //popup behavior
         const name = e.features[0].properties.name;
         const type = e.features[0].properties.type;
+        const photoNum = e.features[0].properties.photoNum;
 
         //set up innerHTML
         const titleDiv = '<div class="modal-title">' + name + '</div>'
@@ -111,7 +112,10 @@ map.on('load', async () => {
                 typeTag = '<div class="bundle-tag"></span>Existing Modular</div>';
                 break;
         }
-        const HTMLContent = titleDiv + typeTag;
+        const description = '<div><p>Photo Number: ' + photoNum + '</p></div>';
+        console.log(description);
+        
+        const HTMLContent = titleDiv + typeTag + description;
 
 
         const featureCoordinates = e.features[0].geometry.coordinates.toString();
