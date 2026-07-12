@@ -9,27 +9,20 @@ const map = new maplibregl.Map({
 
 map.on('load', async () => {
 
-    const modularIcon = await map.loadImage('icons/modular.png');
+    const modularIcon = await map.loadImage('icons/modular-small.png');
     map.addImage('missingModular', modularIcon.data);
-    const boxIcon = await map.loadImage('icons/box.png');
+    const boxIcon = await map.loadImage('icons/box-small.png');
     map.addImage('proposedRack', boxIcon.data);
-
-    const modularIconSmall = await map.loadImage('icons/modular-small.png');
-    map.addImage('missingModularSmall', modularIconSmall.data);
-    const boxIconSmall = await map.loadImage('icons/box-small.png');
-    map.addImage('proposedRackSmall', boxIconSmall.data);
-
-    const selectedIcon = await map.loadImage('icons/selected.png');
-    map.addImage('selected', selectedIcon.data);
-
+    const dropIcon = await map.loadImage('icons/drop-small.png');
+    map.addImage('existingModular', dropIcon.data);
 
     map.addSource('stops', {
         'type': 'geojson',
-        'data': 'ProposedStops.geojson',
+        'data': 'stops071226.geojson',
     }
     );
 
-    map.addLayer({ //base layer
+    map.addLayer({ // icons layer
         'id': 'allStops',
         'type': 'symbol',
         'source': 'stops',
@@ -39,69 +32,15 @@ map.on('load', async () => {
                 'interpolate',
                 ['linear'],
                 ['zoom'],
-                14, 0.5,
-                20, 1
+                10, 0.25,
+                15, 0.25
             ],
             'icon-overlap': 'always'
         },
-        'paint': {
-            'icon-opacity': [
-                'interpolate',
-                ['linear'],
-                ['zoom'],
-                13, 0,
-                14, 1
-            ] // note that features can still be clicked when opacity is 0
-        },
-    });
-
-    map.addLayer({ //small icons layer
-        'id': 'allStopsSmall',
-        'type': 'symbol',
-        'source': 'stops',
-        'layout': {
-            'icon-image': '{type}' + 'Small',
-            'icon-size': [
-                'interpolate',
-                ['linear'],
-                ['zoom'],
-                10, 0.1,
-                15, 0.4
-            ],
-            'icon-overlap': 'always'
-        },
-        'paint': {
-            'icon-opacity': [
-                'interpolate',
-                ['linear'],
-                ['zoom'],
-                13, 1,
-                14, 0
-            ]
-        },
-        'maxzoom': 14
-    });
-
-    map.addLayer({ //selected icon layer
-        'id': 'selectedStop',
-        'type': 'symbol',
-        'source': 'stops',
-        'layout': {
-            'icon-image': 'selected',
-            'icon-size': [
-                'interpolate',
-                ['linear'],
-                ['zoom'],
-                10, 0.3,
-                20, 0.5
-            ],
-            'icon-overlap': 'always'
-        },
-        'filter': ['==', ['get', 'id'], ''],
     });
 
     //Filter by type checkboxes
-    let StopsToFilterArr = ['missingModular', 'proposedRack'];
+    let StopsToFilterArr = ['missingModular', 'proposedRack', 'existingModular'];
 
     document.getElementById('checkboxes').addEventListener('change', (e) => {
         const checkedType = e.target.value;
@@ -123,18 +62,12 @@ map.on('load', async () => {
         const typeFilter = [
             'any', ...StopsToFilterArr.map(type => ['==', ['get', 'type'], type])];
 
-        //applies typeFilter to allStops, allStopsSmall, and selectedStop while keeping selectedStop filter
+        //applies typeFilter to allStops
         map.setFilter('allStops', [
             'all',
             ['!=', ['id'], selectedFeatureId ?? ''],
             typeFilter
         ]);
-        map.setFilter('allStopsSmall', [
-            'all',
-            ['!=', ['id'], selectedFeatureId ?? ''],
-            typeFilter
-        ]);
-        map.setFilter('selectedStop', ['==', ['id'], selectedFeatureId ?? '']);
     })
 
     let selectedFeatureId = null;
@@ -169,37 +102,40 @@ map.on('load', async () => {
         let typeTag = '';
         switch (type) {
             case 'missingModular':
-                typeTag = '<div class="modular-tag"><span class="modular-icon"></span>Modular Removed</div>';
+                typeTag = '<div class="modular-tag"></span>Modular Removed</div>';
                 break;
             case 'proposedRack':
-                typeTag = '<div class="box-tag"><span class="box-icon"></span>Proposed Rack</div>';
+                typeTag = '<div class="box-tag"></span>Proposed Rack</div>';
+                break;
+            case 'existingModular':
+                typeTag = '<div class="bundle-tag"></span>Existing Modular</div>';
                 break;
         }
         const HTMLContent = titleDiv + typeTag;
 
 
-            const featureCoordinates = e.features[0].geometry.coordinates.toString();
-            if (currentFeatureCoordinates !== featureCoordinates) {
-                currentFeatureCoordinates = featureCoordinates;
+        const featureCoordinates = e.features[0].geometry.coordinates.toString();
+        if (currentFeatureCoordinates !== featureCoordinates) {
+            currentFeatureCoordinates = featureCoordinates;
 
-                const coordinates = e.features[0].geometry.coordinates.slice();
+            const coordinates = e.features[0].geometry.coordinates.slice();
 
-                // Ensure that if the map is zoomed out such that multiple
-                // copies of the feature are visible, the popup appears
-                // over the copy being pointed to.
-                while (Math.abs(e.lngLat.lng - coordinates[0]) > 180) {
-                    coordinates[0] += e.lngLat.lng > coordinates[0] ? 360 : -360;
-                }
+            // Ensure that if the map is zoomed out such that multiple
+            // copies of the feature are visible, the popup appears
+            // over the copy being pointed to.
+            while (Math.abs(e.lngLat.lng - coordinates[0]) > 180) {
+                coordinates[0] += e.lngLat.lng > coordinates[0] ? 360 : -360;
+            }
 
-                // Populate the popup and set its coordinates
-                // based on the feature found.
-                setTimeout(() => {
-                    popup
+            // Populate the popup and set its coordinates
+            // based on the feature found.
+            setTimeout(() => {
+                popup
                     .setLngLat(coordinates)
                     .setHTML(HTMLContent)
                     .addTo(map);
-                }, 300)
-            
+            }, 300)
+
         }
     });
 

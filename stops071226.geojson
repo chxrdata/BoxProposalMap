@@ -1,0 +1,695 @@
+{
+   "type": "FeatureCollection",
+   "features": [
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34059,29.64436083 ]
+    },
+    "properties": {
+    "id":1,
+    "name":"Beaty Tower Bus Stop",
+    "type":"missingModular",
+    "address":"1387 Museum Rd",
+    "photoNum":"26",
+    "note":"construction - \"to replace w/ modular\"??"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3391784,29.64728341 ]
+    },
+    "properties": {
+    "id":2,
+    "name":"Norman Hall N 5th Ave",
+    "type":"missingModular",
+    "address":"5th Ave/13th St",
+    "photoNum":"24",
+    "note":"already placed alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34698595,29.64515502 ]
+    },
+    "properties": {
+    "id":3,
+    "name":"McCarty Bus Stop",
+    "type":"missingModular",
+    "address":"McCarty Dr",
+    "photoNum":"NA",
+    "note":"modular removed see below for alternate replacement site"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34571184,29.6407016 ]
+    },
+    "properties": {
+    "id":4,
+    "name":"Biomedical Bus Stop",
+    "type":"missingModular",
+    "address":"1275 Center Dr",
+    "photoNum":"NA",
+    "note":"not addressed…"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.351092,29.64171678 ]
+    },
+    "properties": {
+    "id":5,
+    "name":"Surface Lot / Commuter Lot",
+    "type":"missingModular",
+    "address":"Gale Lemerand south of garage 14",
+    "photoNum":"NA",
+    "note":"may already have an alligator rack there"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35023299,29.64843926 ]
+    },
+    "properties": {
+    "id":6,
+    "name":"Gator Dining Center",
+    "type":"missingModular",
+    "address":"2021 Stadium Rd",
+    "photoNum":"7",
+    "note":""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3420586,29.64655 ]
+    },
+    "properties": {
+    "id":7,
+    "name":"Broward Hall",
+    "type":"missingModular",
+    "address":"680 Broward Dr bldg #0011",
+    "photoNum":"21",
+    "note":"modular removed - \"wait for…\""
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34062082,29.64882619 ]
+    },
+    "properties": {
+    "id":8,
+    "name":"Little Hall – West",
+    "type":"missingModular",
+    "address":"1456 Stadium Rd bldg #0556",
+    "photoNum":"NA",
+    "note":"not addressed…"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34394587,29.64901536 ]
+    },
+    "properties": {
+    "id":9,
+    "name":"Turlington Hall",
+    "type":"missingModular",
+    "address":"330 Newell Dr bldg #0267",
+    "photoNum":"20",
+    "note":"modular removed see below for alternate replacement site"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34044801,29.65070023 ]
+    },
+    "properties": {
+    "id":10,
+    "name":"Gerson Hall",
+    "type":"missingModular",
+    "address":"1368 Union Rd bldg #0054",
+    "photoNum":"17",
+    "note":"replace alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3457318,29.64872825 ]
+    },
+    "properties": {
+    "id":11,
+    "name":"Bryant-Space",
+    "type":"missingModular",
+    "address":"1772 Stadium Rd bldg #0038",
+    "photoNum":"13",
+    "note":"raplace with alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34919959,29.64850651 ]
+    },
+    "properties": {
+    "id":12,
+    "name":"Weil Hall-West",
+    "type":"missingModular",
+    "address":"1949 Stadium Rd bldg #0024 west end",
+    "photoNum":"1",
+    "note":"taps - replace with alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35117163,29.64945019 ]
+    },
+    "properties": {
+    "id":13,
+    "name":"O'Connell Ctr",
+    "type":"missingModular",
+    "address":"250 Gale Lemerad Dr bldg #0094",
+    "photoNum":"5",
+    "note":"mike will email"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":14,
+    "name":"between O'Connnell Center & Stadium",
+    "type":"proposedRack",
+    "address":"NEED",
+    "photoNum":"6",
+    "note":"mike will email"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":16,
+    "name":"path between Heavener/Bryan & Gerson",
+    "type":"proposedRack",
+    "address":"NEED",
+    "photoNum":"18",
+    "note":"maybe"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":17,
+    "name":"SW corner 13th & University (behind wall)",
+    "type":"proposedRack",
+    "address":"NEED",
+    "photoNum":"19",
+    "note":"new location"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":18,
+    "name":"Clock Tower corner across from Turlington replaces former Turlington location",
+    "type":"proposedRack",
+    "address":"NEED",
+    "photoNum":"20",
+    "note":"alternate replacement site for former turlington site"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":19,
+    "name":"between Fine Arts & Architecture - Inner Rd",
+    "type":"proposedRack",
+    "address":"NEED",
+    "photoNum":"23",
+    "note":"proposed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35026157,29.64581593 ]
+    },
+    "properties": {
+    "id":20,
+    "name":"Graham Hall bus stop",
+    "type":"proposedRack",
+    "address":"",
+    "photoNum":"9",
+    "note":"taps -  new location"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":21,
+    "name":"Museum Rd @ Beaty West",
+    "type":"proposedRack",
+    "address":"NEED",
+    "photoNum":"25",
+    "note":"taps - new location - claify"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34497102,29.64492817 ]
+    },
+    "properties": {
+    "id":22,
+    "name":"bus stop across from Dickinson",
+    "type":"proposedRack",
+    "address":"",
+    "photoNum":"27",
+    "note":"taps - new location"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34682845,29.64473974 ]
+    },
+    "properties": {
+    "id":23,
+    "name":"corner McCarty & Museum",
+    "type":"proposedRack",
+    "address":"NEED",
+    "photoNum":"29",
+    "note":"alternative to replace modular removed from mccarty bus stop"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34856682,29.64478317 ]
+    },
+    "properties": {
+    "id":24,
+    "name":"SW corner Museum & Sweetwater",
+    "type":"proposedRack",
+    "address":"",
+    "photoNum":"31",
+    "note":"circle back?"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35063469,29.64222566 ]
+    },
+    "properties": {
+    "id":25,
+    "name":"bus stop Garage #14",
+    "type":"proposedRack",
+    "address":"",
+    "photoNum":"32/33",
+    "note":"taps - new location"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35146461,29.6389196 ]
+    },
+    "properties": {
+    "id":26,
+    "name":"crosswalk Cancer Genetics to Band Field",
+    "type":"proposedRack",
+    "address":"",
+    "photoNum":"34",
+    "note":"suggested was in ca/gen circle - propose crosswalk area instead"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35051035,29.63782354 ]
+    },
+    "properties": {
+    "id":27,
+    "name":"crosswalk Cancer Genetics to Davis Center",
+    "type":"proposedRack",
+    "address":"",
+    "photoNum":"35",
+    "note":"proposed new"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.36853987,29.63751149 ]
+    },
+    "properties": {
+    "id":28,
+    "name":"SW Rec Center crosswalk at Hull Rd",
+    "type":"proposedRack",
+    "address":"",
+    "photoNum":"NA",
+    "note":"not addressed…"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.35796533,29.64643861 ]
+    },
+    "properties": {
+    "id":29,
+    "name":"Frat Row South bus stop",
+    "type":"proposedRack",
+    "address":"",
+    "photoNum":"NA",
+    "note":"not addressed…"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3582655,29.6495307 ]
+    },
+    "properties": {
+    "id":30,
+    "name":"Bruton Geer Law School",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"2",
+    "note":"leave modular as is"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3575725,29.648325 ]
+    },
+    "properties": {
+    "id":31,
+    "name":"Frat Row North bus stop",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"3",
+    "note":"replace with alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3495939,29.6510849 ]
+    },
+    "properties": {
+    "id":32,
+    "name":"Stadium",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"4",
+    "note":"replace with alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.349787,29.6477279 ]
+    },
+    "properties": {
+    "id":33,
+    "name":"Tolbert",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"8",
+    "note":"replace with alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":34,
+    "name":"by Simpson construction area",
+    "type":"existingModular",
+    "address":"NEED",
+    "photoNum":"11",
+    "note":"current construction area - new location"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3477972,29.648473 ]
+    },
+    "properties": {
+    "id":35,
+    "name":"Weil East",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"12",
+    "note":"replace with alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3442171,29.6485514 ]
+    },
+    "properties": {
+    "id":36,
+    "name":"Firehouse Sub walkway",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"14",
+    "note":"replace with alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34120026,29.64936401 ]
+    },
+    "properties": {
+    "id":37,
+    "name":"Carlton Auditorium",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"15",
+    "note":"replace with alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.342125,29.6498698 ]
+    },
+    "properties": {
+    "id":38,
+    "name":"Peabody",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"16",
+    "note":"replace with alligator rack"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":39,
+    "name":"Inner Rd Broward Dining",
+    "type":"existingModular",
+    "address":"NEED",
+    "photoNum":"22",
+    "note":"new location there was no modular removed see #21 abpve"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34017877,29.64493509 ]
+    },
+    "properties": {
+    "id":40,
+    "name":"Museum Rd bus across from Beaty",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"25",
+    "note":"taps - new location"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34911066,29.63650781 ]
+    },
+    "properties": {
+    "id":41,
+    "name":"Parking Garage #9",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"37",
+    "note":"leave modular as is"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3510239,29.6340638 ]
+    },
+    "properties": {
+    "id":42,
+    "name":"Sm Animal Clinic",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"38",
+    "note":"leave modular as is"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":43,
+    "name":"Dairy Science",
+    "type":"existingModular",
+    "address":"NEED",
+    "photoNum":"39",
+    "note":"already have alligator rack there"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34238267,29.6372308 ]
+    },
+    "properties": {
+    "id":44,
+    "name":"Parking Garage #6 by VA",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"40",
+    "note":"leave modular as is"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.34168564,29.64070845 ]
+    },
+    "properties": {
+    "id":45,
+    "name":"Parking Garage #10 by Pede's ER",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"42",
+    "note":"leave modular as is"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  { }
+    },
+    "properties": {
+    "id":46,
+    "name":"Communicore walkway",
+    "type":"existingModular",
+    "address":"NEED",
+    "photoNum":"43",
+    "note":"leave modular as is"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+       "type": "Point",
+       "coordinates":  [ -82.3452759,29.6390315 ]
+    },
+    "properties": {
+    "id":47,
+    "name":"Shands Dental entrance",
+    "type":"existingModular",
+    "address":"",
+    "photoNum":"45",
+    "note":"leave modular as is"
+    }
+  }
+]
+}
