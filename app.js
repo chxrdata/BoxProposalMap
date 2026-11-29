@@ -18,7 +18,7 @@ map.on('load', async () => {
 
     map.addSource('stops', {
         'type': 'geojson',
-        'data': 'stops071226.geojson',
+        'data': 'stops112926.geojson',
     }
     );
 
@@ -113,7 +113,6 @@ map.on('load', async () => {
                 break;
         }
         const description = '<div><p>Photo Number: ' + photoNum + '</p></div>';
-        console.log(description);
         
         const HTMLContent = titleDiv + typeTag + description;
 
